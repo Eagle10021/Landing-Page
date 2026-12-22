@@ -21,16 +21,26 @@ The name comes from Hatsune Miku's shoulder number, 01.
 
 ## Links
 **On 01blue.org**
-- **Portfolio**: [manifest.01blue.org](https://manifest.01blue.org)
-- **Mega Kit Pinouts**: [pinouts.01blue.org](https://pinouts.01blue.org)
-- **Cursorport**: [cursorport.01blue.org](https://cursorport.01blue.org)
-- **BeamNG Livery Maker**: [eagle10021.github.io/BeamNG-Livery-Maker](https://eagle10021.github.io/BeamNG-Livery-Maker/)
+- [Portfolio](https://manifest.01blue.org/)
+- [Legion Control](https://legion.01blue.org/)
+- [Mega Kit Pinouts](https://pinouts.01blue.org/)
+- [Cursorport](https://cursorport.01blue.org/)
 
-**On GitHub**
-- [Legion Control](https://github.com/Eagle10021/Legion-Controller)
+**For BeamNG.drive**
+- [BeamDeck](https://github.com/Eagle10021/BeamDeck)
+- [Voltessa](https://eagle10021.github.io/Voltessa/)
+- [BeamNG Livery Maker](https://eagle10021.github.io/BeamNG-Livery-Maker/)
+
+**Android apps**
+- [Pinscope](https://github.com/Eagle10021/Pinscope)
+- [Longarm](https://github.com/Eagle10021/Longarm)
+- [CMF Bridge](https://github.com/Eagle10021/CMF-Bridge)
+
+**More on GitHub**
 - [Arona SDDM Login](https://github.com/Eagle10021/Arona-SDDM-Login)
+- [Sticker Desk](https://github.com/Eagle10021/sticker-desk)
 - [Algonquin Printing on Linux](https://github.com/Eagle10021/AC-Print-Guide-Linux)
 
-To add a project, copy one `<li>` in `index.html` and change its link, name, description and address.
+To add a project, copy one `<a class="card">` in `index.html` and change its link, name, description and address.
 
 **When you change `styles.css` or `script.js`**, bump the `?v=` number on its link in `index.html`. Cloudflare caches those files for hours, and the new number makes visitors fetch the new version straight away.
